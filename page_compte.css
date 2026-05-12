@@ -1,0 +1,104 @@
+body {
+    text-align: center;
+}
+
+
+h2{
+    font-size: 50px;
+    font-family: Arial, sans-serif;
+}
+
+
+p {
+    font-size: 40px;
+    margin: 10px;
+    color: white (12, 12, 12);
+    text-decoration: none;
+    text-align: center;
+}
+
+
+.container {
+    padding: 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+   background: rgb(4, 58, 233);
+   margin: 15px;
+   padding: 40px;
+   width: 180px;
+   border-radius: 250px;
+   box-shadow: 0 0 10px gray;
+   border-color: rgb(223, 238, 12);
+   color:white;
+   transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card button {
+    background: #0a0a0a;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 25px;
+    font-size: 15px;
+    border-color: white;
+    transform: scale(1.1);
+}
+
+.table-section {
+    padding: 20px;
+}
+
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 3px solid black;
+    padding: 10px;
+    text-align: center;
+    color: white;
+    background: rgb(4, 58, 233);
+}
+
+.conditions {
+    padding: 20px;
+    text-align: center;
+    color: rgb(12, 12, 12);
+}
+
+.conditions ul {
+    padding: 10px;
+    font-size: 30px;
+    background: rgb(4, 58, 233);
+    margin: 15px;
+    padding: 40px;
+    width: 180px;
+    border-radius: 30px;
+    box-shadow: 0 0 10px gray;
+    border-color: blue;
+    color: white;
+    transition: 0.3s;
+}
+
+.conditions:hover {
+    transform: translateY(-10px);
+}
+
+.card p{
+    font-size: 15px;
+}

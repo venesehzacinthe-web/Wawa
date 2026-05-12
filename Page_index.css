@@ -1,0 +1,73 @@
+body {
+    text-align: center;
+}
+
+
+ h2{
+    font-size: 100px;
+    font-family: Arial, sans-serif;
+}
+
+#container p{
+    font-size: 200px;
+    margin: 100px;
+    color: rgb(12, 12, 12);
+    text-decoration: none;
+}
+
+button{
+    background: blue;
+    color: white;
+    border-radius: 20px;
+    border-color: blueviolet;
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 50px;
+     transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-10px);
+}
+
+
+button a {
+    padding: 10px 20px;
+    margin: 5px;
+}
+
+.card {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+ background: rgb(4, 58, 233);
+   margin: 15px;
+   padding: 40px;
+    width: 200px;
+    border-radius: 150px;
+      box-shadow: 0 0 10px gray;
+    color: white;
+     text-align: center;
+      transition: 0.3s;
+      
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+p {
+    font-size: 40px;
+    margin: 10px;
+    color: white (12, 12, 12);
+    text-decoration: none;
+    text-align: center;
+}
+
+.card p{
+       font-size: 20px;
+}
+
